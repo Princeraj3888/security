@@ -1,4 +1,4 @@
-package com.lomatech.cms.responses;
+package com.careforever.security.responses;
 
 public class LoginResponse {
     private String token;

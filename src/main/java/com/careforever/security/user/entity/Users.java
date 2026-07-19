@@ -1,4 +1,4 @@
-package com.lomatech.cms.user.entity;
+package com.careforever.security.user.entity;
 
 import com.baomidou.mybatisplus.annotation.TableName;
 import lombok.Data;

@@ -1,6 +1,6 @@
-package com.lomatech.cms.user.mapper;
+package com.careforever.security.user.mapper;
 
-import com.lomatech.cms.user.entity.Users;
+import com.careforever.security.user.entity.Users;
 import org.apache.ibatis.annotations.Insert;
 import org.apache.ibatis.annotations.Mapper;
 import org.apache.ibatis.annotations.Param;

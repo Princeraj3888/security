@@ -1,6 +1,6 @@
-package com.lomatech.cms.user.model;
+package com.careforever.security.user.model;
 
-import com.lomatech.cms.user.entity.Users;
+import com.careforever.security.user.entity.Users;
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;

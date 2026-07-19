@@ -1,7 +1,7 @@
-package com.lomatech.cms.config;
+package com.careforever.security.config;
 
-import com.lomatech.cms.service.JwtService;
-import com.lomatech.cms.service.UserService;
+import com.careforever.security.service.JwtService;
+import com.careforever.security.service.UserService;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;

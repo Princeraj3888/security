@@ -1,4 +1,4 @@
-package com.lomatech.cms.exceptions;
+package com.careforever.security.exceptions;
 
 import io.jsonwebtoken.ExpiredJwtException;
 import io.jsonwebtoken.security.SignatureException;

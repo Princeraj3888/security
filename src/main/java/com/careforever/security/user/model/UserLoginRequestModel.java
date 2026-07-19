@@ -1,4 +1,4 @@
-package com.lomatech.cms.user.model;
+package com.careforever.security.user.model;
 
 import lombok.Data;
 

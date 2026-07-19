@@ -1,9 +1,9 @@
-package com.lomatech.cms.controller;
+package com.careforever.security.controller;
 
-import com.lomatech.cms.responses.LoginResponse;
-import com.lomatech.cms.service.JwtService;
-import com.lomatech.cms.service.UserService;
-import com.lomatech.cms.user.entity.Users;
+import com.careforever.security.responses.LoginResponse;
+import com.careforever.security.service.JwtService;
+import com.careforever.security.service.UserService;
+import com.careforever.security.user.entity.Users;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
