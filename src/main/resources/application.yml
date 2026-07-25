@@ -2,7 +2,7 @@ server:
   port: 8083
 spring:
   application:
-    name: cms
+    name: auth-service
   datasource:
     url: jdbc:mysql://localhost:3306/cms
     username: root
@@ -14,5 +14,10 @@ mybatis:
     - classpath:/mapper/*Mapper.xml
   configuration:
     map-underscore-to-camel-case: true
+
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka
 
 
